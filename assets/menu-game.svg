@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Game controller illustration">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0f766e"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/><path d="M220 320c0-115 75-160 180-115h0c105-45 180 0 180 115 0 95-74 98-110 28l-35-64h-90l-35 64c-36 70-110 67-110-28z" fill="#e0f2fe"/>
+  <path d="M305 252v58m-29-29h58" stroke="#0f172a" stroke-width="16" stroke-linecap="round"/><circle cx="492" cy="245" r="13" fill="#0f172a"/><circle cx="530" cy="279" r="13" fill="#0f172a"/>
+</svg>

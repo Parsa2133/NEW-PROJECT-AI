@@ -1,0 +1,124 @@
+:root {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page-header,
+.anime-menu {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 36px 0 24px;
+}
+
+.page-header h1 {
+  margin: 0;
+}
+
+.page-header a {
+  color: #dbeafe;
+}
+
+.return-link,
+.series-page a {
+  display: inline-block;
+  border: 1px solid #60a5fa;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.return-link:hover,
+.return-link:focus-visible,
+.series-page a:hover,
+.series-page a:focus-visible {
+  background: #1d4ed8;
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+  transform: translateX(-4px);
+}
+
+.anime-menu {
+  display: grid;
+  gap: 12px;
+  padding-bottom: 48px;
+}
+
+.menu-introduction {
+  margin: 0 0 8px;
+  color: #cbd5e1;
+}
+
+.anime-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 82px;
+  border-left: 8px solid rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  padding: 18px 24px;
+  color: inherit;
+  font-size: clamp(1.1rem, 3vw, 1.6rem);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 160ms ease, filter 160ms ease;
+}
+
+.anime-link:hover,
+.anime-link:focus-visible {
+  filter: brightness(1.12);
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  transform: translateX(8px);
+}
+
+.anime-link span {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+}
+
+.attack { background: #0891b2; }
+.jujutsu { background: #27272a; color: #f87171; }
+.solo { background: #4d7c0f; }
+.death { background: #c2410c; }
+
+.series-page {
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 72px 0;
+}
+
+.series-page h1 {
+  margin-top: 0;
+}
+
+.series-page p {
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+
+@media (max-width: 540px) {
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

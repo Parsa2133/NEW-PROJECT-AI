@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Anime-inspired moonlit illustration">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#312e81"/><stop offset="1" stop-color="#0f172a"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/><circle cx="600" cy="135" r="82" fill="#fb7185"/><path d="M0 405 130 290l100 85 110-150 125 165 90-105 245 120v95H0z" fill="#020617"/>
+  <path d="M230 350c15-68 56-100 104-100s89 32 104 100z" fill="#c4b5fd"/><circle cx="334" cy="205" r="42" fill="#c4b5fd"/>
+</svg>

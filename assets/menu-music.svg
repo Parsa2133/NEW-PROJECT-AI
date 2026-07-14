@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Abstract music illustration">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+  <rect width="800" height="500" fill="#111827"/><circle cx="390" cy="250" r="185" fill="url(#g)"/><circle cx="390" cy="250" r="125" fill="#111827"/><circle cx="390" cy="250" r="24" fill="#f8fafc"/>
+  <path d="M620 120v190a46 46 0 1 1-30-43V166l-145 35v150a46 46 0 1 1-30-43V179z" fill="#f8fafc" opacity=".95"/>
+</svg>
